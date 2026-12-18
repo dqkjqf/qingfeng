@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#05060a">
 <meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
 <meta name="referrer" content="no-referrer">
-<title>账号登录 · 特仑苏旗舰店</title>
+<title>经营数据看板 · 授权访问</title>
 <style id="gateStyle">
 :root{--ink:#eef1f8;--ink-2:rgba(238,241,248,.60);--ink-3:rgba(238,241,248,.38);
   --line:rgba(255,255,255,.10);--blue:#6b8dff;--indigo:#8b6bff;--mint:#4fe3c1;--rose:#ff6b81;
@@ -88,6 +88,8 @@ body{background:#04050a;color:var(--ink);overflow:hidden;position:relative;
 @keyframes in{from{opacity:0;transform:translateY(20px) scale(.968);filter:blur(9px)}to{opacity:1;transform:none;filter:none}}
 .gate::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
   background:radial-gradient(380px 200px at 80% -10%,rgba(107,141,255,.18),transparent 70%)}
+.gate__note{position:relative;z-index:1;margin:14px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.07);
+  font-size:10.5px;line-height:1.75;color:rgba(238,241,248,.46);text-align:center;letter-spacing:.02em}
 .gate__tick{position:absolute;width:9px;height:9px;border:0 solid rgba(255,255,255,.26);pointer-events:none;z-index:2}
 .gate__tick.tl{left:11px;top:11px;border-top-width:1px;border-left-width:1px;border-top-left-radius:4px}
 .gate__tick.tr{right:11px;top:11px;border-top-width:1px;border-right-width:1px;border-top-right-radius:4px}
@@ -683,7 +685,7 @@ html.boot-skip .gate{animation:inFast .8s var(--ease) both}
       <path d="M8 10.5V7.6a4 4 0 0 1 8 0v2.9"/>
     </svg>
   </div>
-  <span class="tag"><i></i>账号登录 · AES-256</span>
+  <span class="tag"><i></i>内部数据系统 · AES-256 加密</span>
 
   <form id="gateForm" autocomplete="off">
     <div class="field" id="userField">
@@ -720,7 +722,7 @@ html.boot-skip .gate{animation:inFast .8s var(--ease) both}
       <button type="button" id="savedClear">清除</button>
     </div>
   </form>
-
+  <p class="gate__note">本页是店铺运营团队内部使用的经营数据看板，仅限授权成员访问。<br>账号与口令只在本机浏览器内用于解密，不会上传到任何服务器。</p>
 </main>
 
 <div class="fp" id="fp" role="dialog" aria-modal="true" aria-labelledby="fpTitle">
